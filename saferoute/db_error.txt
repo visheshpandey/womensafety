@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\Janhavi Pandey\Desktop\webroute\saferoute\test_db.py", line 6, in <module>
+    from app.db.session import engine
+  File "C:\Users\Janhavi Pandey\Desktop\webroute\saferoute\app\db\session.py", line 1, in <module>
+    from sqlalchemy.ext.asyncio import create_async_engine, async_sessionmaker, AsyncSession
+ModuleNotFoundError: No module named 'sqlalchemy'
